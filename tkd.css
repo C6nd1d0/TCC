@@ -1,0 +1,153 @@
+.logo{
+height: 100px;
+margin: 10px;
+margin-right: 120px;
+
+}
+
+header{
+box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+display: flex;
+flex-direction: row;
+align-items: center;
+
+
+}
+
+body{
+margin: 0px;
+
+
+}
+.links a{
+text-decoration: none;
+color: black;
+padding: 20px;
+font-family: TKD;
+font-size: 32px;
+}
+
+@font-face {
+    font-family:TKD;
+    src: url(Spell\ of\ Asia.ttf);
+}
+
+header a:hover{
+
+color: rgb(95, 95, 95);  
+}
+
+.dropdown{
+font-size: 32px;
+margin-left: 120px;
+}
+
+
+.Poomsae h1{
+font-family: TKD;
+margin-left: 10px;
+
+}
+
+.Poomsae{
+
+box-shadow: rgba(0, 0, 0, 0.4) 0px 2px 4px, rgba(0, 0, 0, 0.3) 0px 7px 13px -3px, rgba(0, 0, 0, 0.2) 0px -3px 0px inset;
+
+
+}
+
+.Poomsae div{
+    background-color: rgb(236, 236, 236);
+    min-height: 500px;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.kyorugui{
+    min-height: 700px;
+}
+
+.Poomsae img{
+box-shadow: rgba(136, 165, 191, 0.48) 6px 2px 16px 0px, rgba(255, 255, 255, 0.8) -6px -2px 16px 0px;
+margin-top: 20px;   
+margin-left: 10px; 
+}
+
+.zap{
+    position: fixed;
+    display: inline-block;
+    width: fit-content;
+    height: fit-content;
+    border: none;
+    background: transparent;
+    z-index: 9999;
+}
+
+.zap{
+    bottom: 20px;
+    right: 20px;
+}
+
+
+
+.zap img{
+    width: 55px;
+    height: 55px;
+    border-radius: 15px ;
+}
+
+
+.corpo{
+font-size: 42px;
+box-shadow: rgba(0, 0, 0, 0.4) 0px 2px 4px, rgba(0, 0, 0, 0.3) 0px 7px 13px -3px, rgba(0, 0, 0, 0.2) 0px -3px 0px inset;
+
+}
+
+.button-62 {
+  background: linear-gradient(to bottom right, #EF4765, #FF9A5A);
+  border: 0;
+  border-radius: 12px;
+  color: #FFFFFF;
+  cursor: pointer;
+  display: inline-block;
+  font-family: -apple-system,system-ui,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 2.5;
+  outline: transparent;
+  padding: 0 1rem;
+  text-align: center;
+  text-decoration: none;
+  transition: box-shadow .2s ease-in-out;
+  user-select: none;
+  -webkit-user-select: none;
+  touch-action: manipulation;
+  white-space: nowrap;
+  margin-left: 10px;
+}
+
+.button-62:not([disabled]):focus {
+  box-shadow: 0 0 .25rem rgba(0, 0, 0, 0.5), -.125rem -.125rem 1rem rgba(239, 71, 101, 0.5), .125rem .125rem 1rem rgba(255, 154, 90, 0.5);
+}
+
+.button-62:not([disabled]):hover {
+  box-shadow: 0 0 .25rem rgba(0, 0, 0, 0.5), -.125rem -.125rem 1rem rgba(239, 71, 101, 0.5), .125rem .125rem 1rem rgba(255, 154, 90, 0.5);
+}
+
+h2{
+font-family: TKD;
+margin-left: 10px;
+
+}
+
+p,h3,ul{
+ font-family: -apple-system,system-ui,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+ margin-left: 10px;
+}
+
+
+footer{
+color: white;
+height: 10px;
+
+}
